@@ -193,5 +193,15 @@
     "date": "2026-12-02",
     "number": 1992,
     "answer": "dorky"
+  },
+  {
+    "date": "2026-12-03",
+    "number": 1993,
+    "answer": "radar"
+  },
+  {
+    "date": "2026-12-04",
+    "number": 1994,
+    "answer": "fight"
   }
 ]
