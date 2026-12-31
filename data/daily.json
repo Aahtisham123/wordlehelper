@@ -333,5 +333,10 @@
     "date": "2026-12-30",
     "number": 2020,
     "answer": "timid"
+  },
+  {
+    "date": "2026-12-31",
+    "number": 2021,
+    "answer": "shiny"
   }
 ]
