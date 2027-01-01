@@ -338,5 +338,10 @@
     "date": "2026-12-31",
     "number": 2021,
     "answer": "shiny"
+  },
+  {
+    "date": "2027-01-01",
+    "number": 2022,
+    "answer": "lyric"
   }
 ]
